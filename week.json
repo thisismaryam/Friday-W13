@@ -1,0 +1,11 @@
+{
+  "events": [
+    {"day": "Mon", "start": "09:00", "minutes": 390, "title": "School"},
+    {"day": "Tue", "start": "09:00", "minutes": 390, "title": "School"},
+    {"day": "Tue", "start": "17:00", "minutes": 60, "title": "Football"},
+    {"day": "Wed", "start": "09:00", "minutes": 390, "title": "School"},
+    {"day": "Thu", "start": "09:00", "minutes": 390, "title": "School"},
+    {"day": "Fri", "start": "09:00", "minutes": 390, "title": "School"}
+  ],
+  "blocks": []
+}
