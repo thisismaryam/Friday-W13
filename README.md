@@ -24,15 +24,3 @@ python -m pytest
 
 On a Mac or Linux, type `python3` if `python` is not found. Fill in TODO 1, run the tests, then TODO 2, and so on.
 
-## Plan your real week
-
-Put your week in `week.json` and your to-dos in `todos.json`. Set your free model's settings (never in a file):
-
-```
-export FRIDAY_URL=http://localhost:11434/v1/chat/completions
-export FRIDAY_MODEL=a-model-that-can-call-tools
-export FRIDAY_API_KEY=your-key        # not needed for a local runner
-python friday.py plan
-```
-
-On Windows PowerShell, use `$env:FRIDAY_URL = "..."` instead of `export`. Pick a model that can call tools.
