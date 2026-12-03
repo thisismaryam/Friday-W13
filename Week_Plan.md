@@ -21,3 +21,29 @@ Me, every Sunday night.
 | refusal | Same as max_tokens — an honest "no plan." |
 | max_steps | "Stopped: max_steps after 20 steps…" — no plan claimed |
 | max_seconds | "Stopped: max_seconds after N steps…" — no plan claimed |
+
+
+
+
+
+# Day 1 (today) — already done: commit #1 above
+# Make a small real change (e.g. add WEEK-PLAN.md if you haven't)
+git add WEEK-PLAN.md
+git commit -m "Add WEEK-PLAN.md: done checks and stop reasons"
+git push
+
+git add loop.png
+git commit -m "Add loop diagram"
+git push
+# (that's 3 commits on day 1 — fine)
+
+# Day 2
+# small real change — e.g. add a comment, fix a typo, add one extra test
+git add .
+git commit -m "Tidy comments / add one more test"
+git push
+
+# Day 3
+git add .
+git commit -m "Add .converge and CI workflow"
+git push
